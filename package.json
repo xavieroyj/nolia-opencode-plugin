@@ -1,0 +1,35 @@
+{
+  "name": "@nolia/opencode-plugin",
+  "version": "2.0.0",
+  "description": "Forward OpenCode permission requests to Nolia over pinned HTTPS",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xavieroyj/nolia-opencode-plugin.git"
+  },
+  "homepage": "https://github.com/xavieroyj/nolia-opencode-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/xavieroyj/nolia-opencode-plugin/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src/",
+    "scripts/setup.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "setup": "node scripts/setup.mjs",
+    "smoke": "node scripts/smoke-opencode.mjs"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.5.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
