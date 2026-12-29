@@ -61,4 +61,4 @@ The outgoing permission payload includes session and request IDs for correlation
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache 2.0. See [LICENSE](LICENSE).
